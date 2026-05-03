@@ -1,0 +1,8 @@
+buffers = 15
+break = on
+files = 20
+country = 1
+device = porta.exe baud(1200) bits(8) stop(1.5) parity(none)
+device = portb.exe baud(1200) bits(8) stop(1.5) parity(none)
+device = pport.exe
+shell = \command.com /p

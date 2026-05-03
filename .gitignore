@@ -1,0 +1,16 @@
+# Open Watcom build artifacts
+*.obj
+*.o
+*.map
+*.lst
+*.err
+
+# Final binaries -- include or exclude depending on preference; excluding
+# here so the repo holds only sources, since the binaries can be rebuilt.
+*.sys
+*.exe
+!config.sys
+!config.not
+
+# macOS noise
+.DS_Store
